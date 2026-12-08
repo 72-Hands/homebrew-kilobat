@@ -1,9 +1,9 @@
 class Kilobat < Formula
   desc "macOS network diagnostics CLI and MCP server"
   homepage "https://kilobat.app"
-  url "https://kilobat.app/downloads/kilobat-cli-1.57.1-universal.tar.gz"
+  url "https://kilobat.app/downloads/kilobat-cli-1.57.2-universal.tar.gz"
   version "0.52.4"
-  sha256 "4f1c2aa78d3720e8536e9dc89cf740d99057e8b98b9e050107786249457de24e"
+  sha256 "10617f4f3dd448c355ba09a5fa4ed8432ca876f3f4062e1eadc03641f4c89425"
   license all_of: ["GPL-3.0-only", "CC-BY-4.0", "BSD-2-Clause"]
 
   livecheck do

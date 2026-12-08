@@ -1,8 +1,8 @@
 cask "kilobat" do
-  version "1.57.1"
-  sha256 "17f5d373d694d939865bd6625988bffcca3d47c4f767cecdaa6984be4762b773"
+  version "1.57.2"
+  sha256 "ae2dba6f734612ab008096a427122dc200f3e234e99ab92e4951966fab5c607b"
 
-  url "https://kilobat.app/downloads/Kilobat-1.57.1.dmg"
+  url "https://kilobat.app/downloads/Kilobat-1.57.2.dmg"
   name "Kilobat"
   desc "Menu-bar network monitor: per-app traffic, Wi-Fi diagnostics and data budgets"
   homepage "https://kilobat.app/"
